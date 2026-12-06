@@ -155,7 +155,7 @@ mode_check["late_%"] = (mode_check["late_orders"] / mode_check["orders"] *100).r
 late_by_type = view.groupby("Type").agg(
     orders=("Order Id", "nunique"),
     promised_days=("Days for shipment (scheduled)", "mean"),
-    acyual_days=("Days for shipping (real)", "mean"),
+    actual_days=("Days for shipping (real)", "mean"),
 )
 
 #st.dataframe(late_by_type)
